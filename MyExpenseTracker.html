@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  
+
+  
+body{
+   
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+    
+}
+
+/*title*/
+
+
+.title {
+  margin-top: 3%;
+  margin-left: 20px;
+  margin-right: 20px;
+  font-family: 'Arial', sans-serif;
+  padding: 25px;
+ border-radius: 30px;
+font-size: 20px;
+  background-color: #ffffff;
+color: white;
+  justify-content: space-between;
+  align-items:flex-start;
+  display: flex;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+margin-top: 0px; 
+    }
+
+
+    p{
+   margin-bottom: 15px;
+      font-size: 15px;  
+      color: white;  
+}
+
+.rate{
+  font-size: 18px;
+    border: 2px solid blue;
+ box-shadow: 0 0 5px blue;
+    height: 100px;
+width: 200px;
+  text-align: center;
+   background-color: #2563eb;
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+margin-top: 16px;
+  margin-right: 10px;
+
+}
+
+/*total balance*/
+
+.income,
+.expenses,
+.savings{
+    transition: 0.3s ease;
+}
+
+.income:hover,
+.expenses:hover,
+.savings:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+/* TOP TEXT */
+
+.income p,
+.expenses p,
+.savings p{
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+/* AMOUNT */
+
+.income h2,
+.expenses h2,
+.savings h2{
+    font-size: 45px;
+    margin-top: 15px;
+}
+
+.income{
+
+    height: 80px;
+    width: 200px;
+  text-align: center;
+   background-color: #ffffff;
+    color: rgb(255, 255, 255);
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 20px;
+border-left: green solid 3px;
+margin-right: 20px;
+border-radius: 20px;
+
+box-shadow:3px 5px 10px green;
+font-size: 20px;
+height: 120px;
+width: 450px;
+margin-left: 40px;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+  border-left-width: 8px;
+    border-left-color: lightgreen;
+}
+
+
+.expenses{
+
+ 
+    height: 80px;
+    width: 200px;
+  text-align: center;
+   background-color: white;
+    color: rgb(255, 255, 255);
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 10px;
+  
+border-left: red solid 3px;
+margin-right: 20px;
+border-radius: 20px;
+box-shadow:3px 5px 10px red ;
+font-size: 20px;
+height: 120px;
+width: 450px;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+      border-left-width: 8px;
+    border-left-color:lightcoral;
+}
+
+.savings{
+
+
+    height: 80px;
+    width: 200px;
+  text-align: center  ;
+   background-color: #ffffff;
+
+    color: rgb(255, 255, 255);
+    border-radius: 12px;
+    display: inline-block;
+    margin-top: 20px;
+border-left: orange solid 3px;
+margin-right: 20px;
+border-radius: 20px;
+
+box-shadow:3px 5px 10px orange;
+font-size: 20px;
+height: 120px;
+width: 450px;
+
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+  border-left-width: 8px;
+    border-left-color: lightskyblue;
+}
+
+/*recent transactions*/
+
+
+.recent{
+    color: white;
+
+    width: 700px;
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    margin-top: 40px;
+    margin-left: 20px;
+
+    background:rgba(255,255,255,0.12);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+height: 350px;
+    border-left:8px solid #2563eb;
+}
+
+.recent h2{
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    padding:20px;
+    font-size:22px;
+
+    background: rgba(255,255,255,0.15);
+
+    color:white;
+}
+
+td{
+    padding:20px;
+
+    font-size:20px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,0.15);
+}
+
+tr:hover{
+    background:rgba(255,255,255,0.08);
+}
+
+.intro{
+  background-color: #2563eb;
+  color: white;
+  font-size: 20px;
+}
+
+.minus{
+  color: red;
+}
+.plus{
+  color: green;
+}
+
+.bg{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+
+}
+
+/*chart*/
+
+.chart{
+    padding: 21px;
+    width: 35%;
+    height: 355px;
+margin-top: 90px;
+    border-radius: 50px;
+margin-right : 20px;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+border-left-width: 5px  ;
+border-left-color: #f59e0b;
+    position: absolute;
+    top: 350px;
+    right: 30px;
+}
+
+  
+
+
+.chart h2{
+    color: rgb(255, 255, 255);
+
+    margin-bottom: 25px;
+}
+
+
+
+  /* CHART ITEMS*/
+
+
+.item{
+    margin-bottom: 22px;
+}
+
+.item p{
+    color: rgb(255, 255, 255);
+
+    margin-bottom: 10px;
+
+    font-size: 16px;
+}
+
+
+/*BARS */
+
+.bar{
+    width: 100%;
+
+    height: 14px;
+
+    background: rgba(0, 0, 0, 0.1);
+
+    border-radius: 30px;
+
+    overflow: hidden;
+}
+
+.fill{
+    height: 100%;
+
+    border-radius: 30px;
+}
+
+.green{
+    width: 85%;
+
+    background:
+    linear-gradient(to right,#22c55e,#16a34a);
+}
+
+.red{
+    width: 45%;
+
+    background:
+    linear-gradient(to right,#ef4444,#b91c1c);
+}
+
+.orange{
+    width: 30%;
+
+    background:
+    linear-gradient(to right,#f59e0b,#ea580c);
+}
+
+.blue{
+    width: 45%;
+
+    background:
+    linear-gradient(to right,#3b82f6,#1d4ed8);
+}
+
+
+
+.footer{
+   
+   text-align: center;
+    color:white;
+   font-size: 16px
+   
+
+}
+
+
+@media(max-width:900px){
+
+    .title{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .income,
+    .expenses,
+    .savings{
+        width: 90%;
+        margin: 20px auto;
+        display: block;
+    }
+
+    .recent{
+        width: 90%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .recent h2{
+        font-size: 26px;
+    }
+
+    table{
+        width: 100%;
+    }
+
+    th,
+    td{
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .chart{
+        position: static;
+        width: 90%;
+        margin: 30px auto;
+        height: auto;
+    }
+
+    .title h1{
+        font-size: 32px;
+    }
+
+    .rate{
+        width: 100%;
+    }
+
+    body{
+        padding-bottom: 40px;
+    }
+}
+
+body{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url("./bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+}
+
+
+
+
+
+</style>
+
+<body>
+
+  <div class="title">
+
+
+  <div class="left"> 
+    
+    <h1>My Expense Tracker</h1>
+    <p> <mark>Track your monthly expenses with ease!</mark> </p>
+
+
+
+</div>
+
+<div class="rate">
+
+    <h2>Total Balance
+    <br> &#8377;43000</h2>
+  
+  </div>
+
+
+
+
+</div>
+<br>
+<br>
+<br>
+
+
+</div>
+  
+
+
+<div class="income">
+<p>Total Income</p>
+<h2>+&#8377;50,000</h2>
+
+
+
+</div>
+
+<div class="expenses">
+<p>Total Expenses</p>
+<h2>-&#8377;7,000</h2>
+
+
+</div>
+
+<div class="savings">
+<p>Total Savings</p>
+<h2>+&#8377;43,000</h2>
+
+</div>
+
+
+<div class="recent">
+  <h2>Recent Transactions</h2>
+
+  <div class="table">
+
+<table>
+<tr class="intro">
+  <th>Name</th>
+<th>Data</th>
+   <th>Amount</th>
+  </tr>
+  <tr >
+    <td>Salary</td>
+   <td>10May</td>
+ <td class="plus"> +&#8377;40,000</td>
+  </tr>
+  <tr>
+<td>Groceries</td>
+    <td  >15May</td>
+
+ <td class="minus"> -&#8377;5,000</td>
+  </tr>
+  <tr >
+  <td>Bills</td>
+  <td>18May</td>
+  <td class="minus"> -&#8377;2,000</td>
+  </tr>
+  <tr >
+    <td>Freelance</td>
+     <td>22May</td>
+    <td class="plus"> +&#8377;10,000</td>
+    </tr>
+  </tr>
+
+
+</table>
+
+</div>
+
+</div>
+
+
+    <div class="chart glass">
+
+     <h2><mark>Expense Analytics</mark></h2>
+
+
+      <div class="item">
+
+          <p>Salary</p>
+
+        <div class="bar">
+        <div class="fill green"></div>
+        </div>
+
+      </div>
+
+
+    <div class="item">
+
+        <p>Groceries</p>
+
+         <div class="bar">
+           <div class="fill red"></div>
+         </div>
+
+      </div>
+
+
+    <div class="item">
+
+        <p>Bills</p>
+
+   <div class="bar">
+           <div class="fill orange"></div>
+       </div>
+
+    </div>
+    <div class="item">
+
+    <p>Freelance</p>
+   <div class="bar">
+       <div class="fill blue"></div>
+        </div>
+
+    </div>
+       </div>
+          </div>
+             </div>
+
+
+<br>
+<br>
+
+   <div class="footer">
+    Designed By Khansamir ✨
+</div>
+
+</div>
+
+</body>
+
+
+</html>
